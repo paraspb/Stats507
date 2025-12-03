@@ -52,7 +52,7 @@ dpa_env/
 
 # Model outputs (comment out if you want to track these)
 dpa_results/
-dpa_results_*/
+# dpa_results_*/
 final_results/
 
 # Logs
