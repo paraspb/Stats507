@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpa-ir-spectroscopy"
+version = "1.0.0"
+description = "Distributional Principle Autoencoder for Molecular IR Spectroscopy Analysis"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Paras P Boruah", email = "paraspb@umich.edu"}
+]
+keywords = [
+    "deep learning",
+    "autoencoder",
+    "molecular spectroscopy",
+    "IR spectroscopy",
+    "chemoinformatics",
+    "probabilistic models"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+dependencies = [
+    # Core numerical computing
+    "numpy>=1.21.0,<2.0.0",
+    "pandas>=1.3.0,<3.0.0",
+    
+    # Deep learning framework
+    "torch>=1.10.0,<3.0.0",
+    
+    # Machine learning utilities
+    "scikit-learn>=1.0.0,<2.0.0",
+    
+    # Visualization libraries
+    "matplotlib>=3.4.0,<4.0.0",
+    "seaborn>=0.11.0,<1.0.0",
+    
+    # Progress bars
+    "tqdm>=4.62.0,<5.0.0",
+    
+    # Dimensionality reduction
+    "umap-learn>=0.5.0,<1.0.0",
+    
+    # Molecular structure analysis
+    "rdkit>=2022.03.1",
+    
+    # Jupyter notebook support
+    "jupyter>=1.0.0",
+    "notebook>=6.4.0",
+    "ipykernel>=6.0.0",
+    
+    # DPA (Distributional Principal Autoencoder)
+    "DistributionalPrincipalAutoencoder @ git+https://github.com/WenboGong/DistributionalPrincipalAutoencoder.git",
+]
+
+[project.urls]
+Homepage = "https://github.com/paraspb/Stats507"
+Repository = "https://github.com/paraspb/Stats507"
+Documentation = "https://github.com/paraspb/Stats507/blob/main/Final_Project/README.md"
