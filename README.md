@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project applies **Deep Probabilistic Autoencoder (DPA)** to molecular infrared (IR) spectroscopy data for unsupervised learning of molecular structure-property relationships. The DPA model learns hierarchical latent representations of IR spectra and enables reconstruction, generation, and analysis of molecular vibrational signatures.
+This project applies **Distributional Principal Autoencoder (DPA)** to molecular infrared (IR) spectroscopy data for unsupervised learning of molecular structure-property relationships. The DPA model learns hierarchical latent representations of IR spectra and enables reconstruction, generation, and analysis of molecular vibrational signatures.
 
 ### Key Features
 - **Hierarchical latent space learning** from IR spectra
@@ -23,7 +23,7 @@ This project applies **Deep Probabilistic Autoencoder (DPA)** to molecular infra
 
 ```bash
 git clone https://github.com/paraspb/Stats507.git
-cd Stats507/Final_Project
+cd Stats507
 ```
 
 ### Step 2: Install All Dependencies
@@ -110,7 +110,7 @@ jupyter notebook final_project.ipynb
 
 ## Model Architecture
 
-### DPA (Distributional Probabilistic Autoencoder)
+### DPA (Distributional Principal Autoencoder)
 
 The DPA uses a hierarchical latent variable model with:
 - **Input**: IR spectra (2000 frequency points)
@@ -138,11 +138,12 @@ Where:
 ## Project Structure
 
 ```
-Final_Project/
+Stats507/
 ├── train_dpa.py              # Training script for DPA model
 ├── final_project.ipynb        # Analysis and visualization notebook
 ├── pyproject.toml             # Project dependencies and configuration
 ├── README.md                  # This file
+├── .gitignore                 # Git ignore rules
 ├── dpa_results_80K/           # Trained model checkpoints (generated)
 └── final_results/             # Analysis outputs (generated)
 ```
@@ -181,27 +182,6 @@ CREATE TABLE molecule (
 - **Optimal balance**: ~62D latent space (32x compression)
 - **Latent space properties**: Molecular properties (Eg, HOMO, LUMO) correlate with latent codes
 - **Chemical clustering**: Functional groups cluster in learned representations
-
----
-
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@misc{dpa_ir_spectroscopy,
-  title={Deep Probabilistic Autoencoder for Molecular IR Spectroscopy},
-  author={Your Name},
-  year={2025},
-  institution={University of Michigan}
-}
-```
-
----
-
-## License
-
-This project is licensed under the MIT License.
 
 ---
 
@@ -249,7 +229,7 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @misc{dpa_ir_spectroscopy_2025,
-  title={Deep Probabilistic Autoencoder for Molecular IR Spectroscopy},
+  title={Distributional Principal Autoencoder for Molecular IR Spectroscopy},
   author={Boruah, Paras P},
   year={2025},
   institution={University of Michigan},
